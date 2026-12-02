@@ -305,7 +305,7 @@ export default function LivePage() {
         "Experience the ceremony with live photos.",
       date: "2026-12-02",
       location: "Pedapuram, Andhrapradesh",
-      thumbnail: "/thumbnail/dec2.png",
+      thumbnail: "/thumbnail/dec2.jpg",
       youtubeLiveUrl: "https://youtube.com/live/D4kZpWPtsuo?feature=share",
       photoUrl: "https://link.camtom.in/IESR0am3WIbblVbyi30I",
     }
