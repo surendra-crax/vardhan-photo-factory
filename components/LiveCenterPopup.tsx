@@ -5,13 +5,13 @@ import { useEffect, useState } from "react";
 /* =======================
    CHANGE ONLY THESE
 ======================= */
-  // const LIVE_YOUTUBE_URL =
-  //  "https://youtube.com/live/eTQvJjEMod8?feature=share";
+   const LIVE_YOUTUBE_URL =
+   "https://youtube.com/live/D4kZpWPtsuo?feature=share";
 
 const PHOTO_URL =
-   "https://link.camtom.in/I56AIGADf6nEXSNJmCUf";
+   "https://link.camtom.in/IESR0am3WIbblVbyi30I";
 
-const THUMBNAIL_URL = "/thumbnail/nov26.png";
+const THUMBNAIL_URL = "/thumbnail/dec2.png";
 
 const ANIMATION_DURATION = 700;
 
@@ -74,7 +74,7 @@ const LiveCenterPopup = () => {
         </div>
 
         <h1 style={styles.title}>
-     VINAY & VARSHINI WEDDING CEREMONY
+     AMRUTHA & YUVA CHAITANYA WEDDING CEREMONY
         </h1>
 
           <p style={styles.subtitle}>
@@ -82,7 +82,7 @@ const LiveCenterPopup = () => {
         </p>
 
         {/* Watch Live */}
-           {/* <a
+           { <a
           href={LIVE_YOUTUBE_URL}
           target="_blank"
           rel="noopener noreferrer"
@@ -94,7 +94,7 @@ const LiveCenterPopup = () => {
           }}
         >
           🔴 Watch Live on YouTube
-        </a>    */}
+        </a>    }
 
         {/* Get Photos */}
         <a
