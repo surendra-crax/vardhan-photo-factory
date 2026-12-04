@@ -74,7 +74,7 @@ const LiveCenterPopup = () => {
         </div>
 
         <h1 style={styles.title}>
-     AMRUTHA & YUVA CHAITANYA WEDDING CEREMONY
+    JAGADEESH & SWETHA WEDDING CEREMONY
         </h1>
 
           <p style={styles.subtitle}>
