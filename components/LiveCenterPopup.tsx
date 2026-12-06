@@ -6,12 +6,12 @@ import { useEffect, useState } from "react";
    CHANGE ONLY THESE
 ======================= */
    const LIVE_YOUTUBE_URL =
-   "https://youtube.com/live/vMBWS-amXe8?feature=share";
+   "https://youtube.com/live/";
 
 const PHOTO_URL =
-   "https://link.camtom.in/8ieTXiwCzqPjE9NizcOm";
+   "https://link.camtom.in/iBvTLd3LXTeuE7VGa5FU";
 
-const THUMBNAIL_URL = "/thumbnail/dec44.png";
+const THUMBNAIL_URL = "/thumbnail/dec66.png";
 
 const ANIMATION_DURATION = 700;
 
