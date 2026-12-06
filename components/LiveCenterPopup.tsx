@@ -11,7 +11,7 @@ import { useEffect, useState } from "react";
 const PHOTO_URL =
    "https://link.camtom.in/iBvTLd3LXTeuE7VGa5FU";
 
-const THUMBNAIL_URL = "/thumbnail/dec66.png";
+const THUMBNAIL_URL = "/thumbnail/dec66.jpg";
 
 const ANIMATION_DURATION = 700;
 
@@ -74,7 +74,7 @@ const LiveCenterPopup = () => {
         </div>
 
         <h1 style={styles.title}>
-    JAGADEESH & SWETHA WEDDING CEREMONY
+    OJAS RUDRA FIRST BIRTHDAY
         </h1>
 
           <p style={styles.subtitle}>
