@@ -11,7 +11,7 @@ import { useEffect, useState } from "react";
 const PHOTO_URL =
    "https://link.camtom.in/iBvTLd3LXTeuE7VGa5FU";
 
-const THUMBNAIL_URL = "/thumbnail/dec66.jpg";
+const THUMBNAIL_URL = "/thumbnail/Dec66.jpg";
 
 const ANIMATION_DURATION = 700;
 
