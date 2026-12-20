@@ -9,9 +9,9 @@ import { useEffect, useState } from "react";
    "https://youtube.com/live/";
 
 const PHOTO_URL =
-   "https://link.camtom.in/iBvTLd3LXTeuE7VGa5FU";
+   "https://link.camtom.in/o5RDGWlB47dddsNO2gJn";
 
-const THUMBNAIL_URL = "/thumbnail/Dec66.jpg";
+const THUMBNAIL_URL = "/thumbnail/Dec20.jpg";
 
 const ANIMATION_DURATION = 700;
 
