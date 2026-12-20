@@ -74,7 +74,7 @@ const LiveCenterPopup = () => {
         </div>
 
         <h1 style={styles.title}>
-    OJAS RUDRA FIRST BIRTHDAY
+    HALF SAREE CEREMONY OF BHAVIJNA SAREE
         </h1>
 
           <p style={styles.subtitle}>
