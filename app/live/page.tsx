@@ -316,7 +316,7 @@ export default function LivePage() {
         "Experience the ceremony with live photos.",
       date: "2026-12-30",
       location: "Tanuku, Andhrapradesh",
-      thumbnail: "/thumbnail/dec30.png",
+      thumbnail: "/thumbnail/dec30.jpg",
       youtubeLiveUrl: "https://youtube.com/live/uMOjkT9RiPI?feature=share",
       photoUrl: "https://link.camtom.in/iwjfQchrOfPpNT9vvVYF",
     }
