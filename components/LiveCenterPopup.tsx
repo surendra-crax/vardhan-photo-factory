@@ -6,10 +6,10 @@ import { useEffect, useState } from "react";
    CHANGE ONLY THESE
 ======================= */
    const LIVE_YOUTUBE_URL =
-   "https://youtube.com/live/";
+   "https://youtube.com/live/uMOjkT9RiPI?feature=share";
 
 const PHOTO_URL =
-   "https://link.camtom.in/o5RDGWlB47dddsNO2gJn";
+   "https://link.camtom.in/iwjfQchrOfPpNT9vvVYF";
 
 const THUMBNAIL_URL = "/thumbnail/dec30.jpg";
 
